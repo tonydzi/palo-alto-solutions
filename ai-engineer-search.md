@@ -44,7 +44,7 @@ Three finalists, one real task, reviewed for hidden bugs and error handling.
 | Step | Price | Terms |
 |---|---|---|
 | Sprint, 14 days | **$5,000** | non-refundable start; if fewer than 3 verified, opted-in engineers in 14 days, we search up to 14 more days free |
-| Successful hire | **18% of base salary** | the $5,000 is deducted; one free replacement sprint if the hire leaves within 60 days; you employ the engineer directly |
+| Successful hire | **18% of first-year base salary** | invoiced when the engineer starts; the $5,000 is deducted; one free replacement sprint if the hire leaves within 60 days; you employ the engineer directly |
 
 ## Why us: we built it for ourselves first
 

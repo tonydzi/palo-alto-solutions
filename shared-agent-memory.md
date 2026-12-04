@@ -46,7 +46,7 @@ You ask the 20 hard questions both sides signed off in advance. Each answer must
 | Step | Price | Terms |
 |---|---|---|
 | Diagnostic call | **free** | 20 minutes, the exam questions are yours to keep |
-| 30-day pilot, one department | **$2,500** | below 85% on the 20-question exam, you do not pay the second half |
+| 30-day pilot, one department | **$2,500** | total price, paid in two halves of $1,250; below 85% on the 20-question exam, the second half is not charged |
 | Company-wide rollout | **$15,000-$40,000** | 6-10 weeks, all departments, role-based access |
 | Ongoing care | **$2,000-$6,000 / month** | index quality, new sources, monthly memory audit |
 
