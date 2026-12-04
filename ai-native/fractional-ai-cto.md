@@ -33,7 +33,7 @@ I do this every day on my own lab. Our fleet is governed by a written rulebook, 
 
 **How is this different from a consultant?**
 
-A consultant writes recommendations. I own the outcome: I make decisions, review the code and the agents' output, and I am accountable for the monthly numbers.
+A consultant writes recommendations. I make the technical decisions, review the code and the agents' output, and report the monthly numbers. Results are measured, not guaranteed: if the numbers do not move, we change the plan or stop.
 
 **Will you work with our existing CTO?**
 

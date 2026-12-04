@@ -15,9 +15,9 @@ Web version: https://palo-alto.ai/ai-native/for-business/
 
 Start with the [five-day audit](https://palo-alto.ai/ai-native/ai-native-audit/), then move the first workflows to agents with a [deployment sprint](https://palo-alto.ai/ai-native/ai-agent-deployment/). Governance comes with it: an inventory of AI use, rules for agents as versioned files, an approval step for anything external, and a record of who approved what. Your people are trained on their own real tasks, not in a generic course.
 
-## Governance you can show an auditor
+## Governance mapped to public frameworks
 
-Our lab governs its own fleet this way and has published the model: an eight-domain control model for agents with delegated authority, and a threat model mapped to the OWASP Top 10 for LLM Applications and MITRE ATLAS. I bring the same discipline to your company.
+Our lab governs its own fleet this way and has published the model: an eight-domain control model for agents with delegated authority, and a threat model mapped to the OWASP Top 10 for LLM Applications and MITRE ATLAS. This is alignment, not a certification; I bring the same discipline to your company and work with your auditors.
 
 ## What it costs
 
@@ -31,7 +31,7 @@ Our lab governs its own fleet this way and has published the model: an eight-dom
 
 **We are in a regulated industry. Is that a problem?**
 
-No, but it shapes the design: data stays in your cloud, models receive only what one answer needs, and regulated steps keep a human approval. We agree this in writing first.
+No, but it shapes the design: data stays in your cloud by default, models receive only what one answer needs and only from providers you approve, and regulated steps keep a human approval. We agree this in writing first.
 
 ## Contact
 

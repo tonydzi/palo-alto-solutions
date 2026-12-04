@@ -13,7 +13,7 @@ Web version: https://palo-alto.ai/ai-native/fractional-ai-cto-cost/
 
 ## How to compare with a full-time hire
 
-A full-time CTO costs salary, equity, benefits, months of search and the risk of a wrong hire. A fractional CTO costs a monthly fee you can stop. The fair comparison is not salary against fee; it is what each produces in the first 90 days.
+A full-time CTO costs salary, equity, benefits, months of search and the risk of a wrong hire. A fractional CTO costs a monthly fee with a three-month minimum and 30 days' notice after that. The fair comparison is not salary against fee; it is what each produces in the first 90 days.
 
 Check payback with one formula: hours of work moved to agents per month, times the loaded hourly cost of the people who did it, minus the monthly AI and tooling cost. If that number is not larger than the fee by month three, the engagement is not working and we should say so. Example only, not a client result: 300 hours a month moved, at $60 an hour, minus $2,000 of AI spend, is $16,000 a month.
 

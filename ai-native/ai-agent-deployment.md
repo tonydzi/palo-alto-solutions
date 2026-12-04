@@ -14,7 +14,7 @@ Web version: https://palo-alto.ai/ai-native/ai-agent-deployment/
 
 ## What makes it production
 
-Every agent we ship has four things: memory of your company, permissions that cannot be talked around, a written rule file it loads every time, and a test that turns red when its output is wrong. Without those four, an agent is a demo that quietly stops working in a month. We have the scars to prove it: our [casebook of control-plane failures](https://github.com/tonydzi/agent-control-plane-casebook) is public.
+Every agent we ship has four things: memory of your company, permissions enforced in code rather than in the prompt, a written rule file it loads every time, and tests for the failure modes we agreed on up front. Without those four, an agent is a demo that quietly stops working in a month. No system is perfect, so every workflow also gets monitoring and a human escalation path. We have the scars to prove it: our [casebook of control-plane failures](https://github.com/tonydzi/agent-control-plane-casebook) is public.
 
 ## Steps
 

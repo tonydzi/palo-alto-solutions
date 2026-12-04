@@ -1,4 +1,4 @@
-# I make companies AI-native
+# Fractional AI CTO: I make companies AI-native
 
 > Fractional AI CTO. I put AI agents to work inside your engineering and operations, set the rules they run by, and train your people to manage them.
 
@@ -25,7 +25,7 @@ Getting there is an engineering and management problem, not a tool purchase. Age
 
 I run an AI-native lab myself. The Palo Alto AI Research Lab works through a fleet of AI agents on several machines, 32 models from several vendors and 147.4 billion tokens processed (ledger of 2026-11-29). The same fleet produced 135 pull requests merged into 88 other people's repositories, including Microsoft, Google and the UK AI Security Institute.
 
-Before the lab I spent eleven years as a hired COO and CTO at a startup incubator and software house: 40+ developers managed as product owner, an in-house CRM used daily by up to 30 operators. I program in Python and C++. More on the [proof page](https://palo-alto.ai/ai-native/proof/) and [about me](https://palo-alto.ai/ai-native/about/).
+Since 2015 I have also worked as a hired COO and CTO at a startup incubator and software house, eleven years in all: 40+ developers managed as product owner, an in-house CRM used daily by up to 30 operators. I program in Python and C++. More on the [proof page](https://palo-alto.ai/ai-native/proof/) and [about me](https://palo-alto.ai/ai-native/about/).
 
 ## Questions
 

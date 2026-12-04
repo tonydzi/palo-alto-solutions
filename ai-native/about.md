@@ -10,11 +10,11 @@ I trained in computer security at MEPhI (BSc and MSc) and hold a PhD in Educatio
 
 For eleven years, from 2015, I was a hired COO and CTO at a startup incubator and software house in Asia-Pacific: I managed 40+ developers as product owner, ran startup cohorts and advisor matching, and built an in-house CRM used daily by up to 30 operators, after five years building Salesforce and Microsoft Navision systems.
 
-Since 2023 I lead the Palo Alto AI Research Lab, an independent lab that runs a multi-machine AI agent fleet in public and publishes its failures and rules. I hosted 58 community events in 2025 and grew a community of 100+ AI practitioners.
+Since 2023 I lead the Palo Alto AI Research Lab, an independent lab that runs a multi-machine AI agent fleet in public and publishes its failures and rules. The lab hosted 58 community events in 2025 (counted from its [public Luma calendar](https://luma.com/PaloAltoAi)) and grew a community of 100+ AI practitioners.
 
 ## Where and how
 
-I work between Palo Alto, California and Lisbon. Calls on Google Meet, mornings Pacific time, which is the afternoon in Europe. English or Russian. Authorized to work in the US and the EU without sponsorship.
+I work between Palo Alto, California and Lisbon. Calls on Google Meet, mornings Pacific time, which is the afternoon in Europe. English or Russian.
 
 ## Elsewhere
 

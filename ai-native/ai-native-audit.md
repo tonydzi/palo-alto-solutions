@@ -27,7 +27,7 @@ Day 1: interviews with you and three to six people who do the work. Days 2 and 3
 | Step | Price | Terms |
 |---|---|---|
 | Intro call | free | 30 minutes; we choose the first workflow to examine |
-| AI-native audit | $5,000 | five business days, fixed scope; if you do not find the plan useful, tell me at the readout and I refund the fee |
+| AI-native audit | $5,000 | five business days, fixed scope; if you do not find the plan useful, tell me within 7 days of the readout and the fee is refunded, as set out in the written agreement |
 | Credit | 100% | the audit fee is credited against a deployment sprint or fractional CTO started within 30 days |
 
 ## Questions

@@ -1,4 +1,4 @@
-# For startups: ship like a team three times your size
+# For startups: ship like a bigger team
 
 > You have a small team and a runway. I set up an AI-native way of building so the team you have can carry the roadmap you promised investors.
 
@@ -25,7 +25,7 @@ I spent eleven years on the operating side of a startup incubator: cohorts, advi
 |---|---|---|
 | Startup technical advisor | $3,500 / month | two hours a week, decisions, hiring, investor calls |
 | AI-native engineering setup | $7,500 | two weeks: agents, rule file, test gate, team trained |
-| Technical due diligence | $5,000 | one week, for investors or before a round; a written report |
+| Technical due diligence | $5,000 | one week, for investors or before a round; a written engineering opinion, not legal or financial advice |
 
 ## Questions
 
