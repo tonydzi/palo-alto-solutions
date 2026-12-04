@@ -8,7 +8,7 @@ Web version: https://palo-alto.ai/ai-native/
 
 An AI-native company is not one that bought ChatGPT seats. It is one where agents do a measurable share of the work: they write and review code, answer the routine part of support, keep the CRM current, prepare the weekly numbers, and people spend their day deciding and checking instead of typing.
 
-Getting there is an engineering and management problem, not a tool purchase. Agents need memory of your company, access that is safe, rules they actually follow, tests that catch them when they are wrong, and someone who owns the result. That is the job I take.
+Getting there is an engineering and management problem, not a tool purchase. Agents need memory of your company, access that is safe, written rules, checks that catch when they break those rules, tests that catch them when they are wrong, and someone who owns the result. That is the job I take.
 
 ## Where to start
 

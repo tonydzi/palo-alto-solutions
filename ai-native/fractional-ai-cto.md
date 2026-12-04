@@ -7,7 +7,7 @@ Web version: https://palo-alto.ai/ai-native/fractional-ai-cto/
 ## What I take responsibility for
 
 - Architecture: which models, which agents, where your data lives and who can reach it.
-- The engineering workflow: coding agents, review gates, tests that fail when an agent is wrong, release rhythm.
+- The engineering workflow: coding agents, review gates, tests for the agent failures we agreed to catch, release rhythm.
 - Rules for agents written as files in your repository, so every model and every new hire starts from the same playbook.
 - The AI and cloud budget: subscriptions, API spend and machines, measured weekly.
 - Your team and contractors: who does what once agents take the routine work, and training them to run the agents.

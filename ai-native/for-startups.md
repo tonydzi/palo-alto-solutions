@@ -24,7 +24,7 @@ I spent eleven years on the operating side of a startup incubator: cohorts, advi
 | Step | Price | Terms |
 |---|---|---|
 | Startup technical advisor | $3,500 / month | two hours a week, decisions, hiring, investor calls |
-| AI-native engineering setup | $7,500 | two weeks: agents, rule file, test gate, team trained |
+| Proof of concept: your engineering loop | $7,500 | the same two-week proof of concept as on the deployment page, applied to engineering: coding agents, rule file, test gate, team trained |
 | Technical due diligence | $5,000 | one week, for investors or before a round; a written engineering opinion, not legal or financial advice |
 
 ## Questions
