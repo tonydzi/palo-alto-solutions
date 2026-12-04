@@ -109,7 +109,7 @@ Access tiers by role (for example finance, sales, engineering, board), applied b
 
 **How do we know it works?**
 
-The pilot ends with an exam on 20 questions you write. Each answer must cite its source. Below 85% correct, you do not pay the second half.
+The pilot ends with an exam on 20 questions you write. Each answer must cite its source. The pilot costs $2,500, paid in two halves of $1,250; below 85% correct, the second half is not charged.
 
 **How much of our time does the pilot take?**
 

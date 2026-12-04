@@ -52,7 +52,7 @@ We published the control model these guardrails implement: eight domains of cont
 
 Our own fleet runs six agent tools on five machines under that model. Our rule: a change is not called done until models from at least three vendors have reviewed it.
 
-According to his public profile (linked below), Anton served as hired COO and CTO for a software house and incubator, scaled a distributed engineering organisation to 40+ developers, and advised enterprise subsidiaries of Foxconn and ANA Airlines. He works between Palo Alto and Lisbon.
+According to his public profile at palo-alto.ai/anton/, Anton served as hired COO and CTO for a software house and incubator, scaled a distributed engineering organisation to 40+ developers, and advised enterprise subsidiaries of Foxconn and ANA Airlines. He works between Palo Alto and Lisbon.
 
 Published work behind this page:
 
