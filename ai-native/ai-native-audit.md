@@ -1,6 +1,6 @@
 # AI-native audit in five business days
 
-> Find out which work AI agents should take over first, what it costs and when it pays back. Before you buy more tools or cut anyone.
+> Find out which work AI agents should take over first, what it costs and whether and when it pays back. Before you buy more tools or cut anyone.
 
 Web version: https://palo-alto.ai/ai-native/ai-native-audit/
 

@@ -12,7 +12,7 @@ Getting there is an engineering and management problem, not a tool purchase. Age
 
 ## Where to start
 
-- [AI-native audit](https://palo-alto.ai/ai-native/ai-native-audit/): five business days, a written plan of which work goes to agents first, what it costs and when it pays back.
+- [AI-native audit](https://palo-alto.ai/ai-native/ai-native-audit/): five business days, a written plan of which work goes to agents first, what it costs and whether and when it pays back.
 - [Fractional AI CTO](https://palo-alto.ai/ai-native/fractional-ai-cto/): monthly technical leadership; I own architecture, agents, the team's AI workflow and the budget.
 - [AI agent deployment](https://palo-alto.ai/ai-native/ai-agent-deployment/): a fixed-scope sprint that puts the first agent workflows into production with your team.
 

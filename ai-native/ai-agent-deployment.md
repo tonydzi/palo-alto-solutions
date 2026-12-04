@@ -24,8 +24,8 @@ Week 1: choose workflows and the number that defines success. Weeks 2 to 4: buil
 
 | Step | Price | Terms |
 |---|---|---|
-| Proof of concept | $7,500 | two weeks, one workflow, working in your environment with a measured result |
-| Deployment sprint | $15,000-$40,000 | four to six weeks, one to three workflows into production, handover and training |
+| Proof of concept | $7,500 | two weeks, one workflow built in your environment and measured against the baseline, whatever the result |
+| Deployment sprint | $15,000-$40,000 | four to six weeks, aiming to put one to three workflows into production; the timeline is fixed in the written scope; handover and training |
 | Ongoing care | $2,000-$6,000 / month | model updates, new workflows, monthly quality audit |
 
 ## Questions
