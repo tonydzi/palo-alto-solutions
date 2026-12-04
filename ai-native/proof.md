@@ -6,9 +6,9 @@ Web version: https://palo-alto.ai/ai-native/proof/
 
 ## Case: our own lab runs on agents
 
-The Palo Alto AI Research Lab is my working example of an AI-native company. Agents on several machines work through 32 models from several vendors; the fleet has processed 147.4 billion tokens ([public ledger](https://palo-alto.ai/fleet/tokens/), 2026-11-29). Thirteen daily autonomous lanes do code review, documentation checks and bug reports, with a human approval gate on anything that leaves the lab.
+The Palo Alto AI Research Lab is my working example of an AI-native company. Agents on several machines work through 32 models from several vendors; the fleet has processed 147.4 billion tokens ([public ledger](https://palo-alto.ai/fleet/tokens/), 2026-11-29). Thirteen daily autonomous lanes do code review, documentation checks and bug reports, with human approval gates on outbound work.
 
-The CRM is fed by agents from messengers and calls: 14,210 contacts and 12,343 two-way conversations (internal measurement, 2026-12-03). Rules for every model live in one versioned file, and every failure is written down.
+The CRM is fed by agents from messengers and calls: 14,210 contacts and 12,343 two-way conversations (internal measurement, 2026-12-03). Rules for every model live in one versioned file, and failures are written down.
 
 ## Case: code accepted by strangers
 

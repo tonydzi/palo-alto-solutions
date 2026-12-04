@@ -8,8 +8,9 @@ Web version: https://palo-alto.ai/ai-native/fractional-ai-cto-cost/
 
 - Startup technical advisor: $3,500 / month, two hours a week.
 - Fractional AI CTO: $12,500 / month for one day a week; $22,000 / month for two.
-- AI-native audit: $5,000, five business days, refundable if the plan is not useful.
-- Proof of concept: $7,500, two weeks. Deployment sprint: $15,000 to $40,000.
+- AI-native audit: $5,000, five business days; refunded if you tell me within 7 days of the readout that the plan is not useful.
+- Proof of concept: $7,500, two weeks. Deployment sprint: $15,000 to $40,000. Ongoing care: $2,000 to $6,000 / month.
+- Technical due diligence: $5,000, one week. AI training for teams: $4,000.
 
 ## How to compare with a full-time hire
 
@@ -19,7 +20,7 @@ Check payback with one formula: hours of work moved to agents per month, times t
 
 ## When it is not worth it
 
-If your company has fewer than three people doing technical or operational work, a few advisory hours are enough. If you already have a strong CTO with time for AI, you need a deployment sprint, not a second leader.
+If your company has fewer than three people doing technical or operational work, a few advisory hours are enough. If you already have a strong CTO with time for AI, a deployment sprint may be enough; if your CTO has no time for it, I work alongside them on the AI layer.
 
 ## Questions
 

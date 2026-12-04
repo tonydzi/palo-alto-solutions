@@ -8,18 +8,18 @@ Web version: https://palo-alto.ai/ai-native/fractional-ai-cto/
 
 - Architecture: which models, which agents, where your data lives and who can reach it.
 - The engineering workflow: coding agents, review gates, tests that fail when an agent is wrong, release rhythm.
-- Rules for agents written as files in your repository, so every model and every new hire follows the same playbook.
+- Rules for agents written as files in your repository, so every model and every new hire starts from the same playbook.
 - The AI and cloud budget: subscriptions, API spend and machines, measured weekly.
 - Your team and contractors: who does what once agents take the routine work, and training them to run the agents.
 - Security: secrets, permissions and the actions an agent may never take without a human.
 
 ## How a month looks
 
-Week one of every month we fix the plan: two or three workflows to move to agents, each with a number that says whether it worked. During the month I work in your channels and your repositories, review what the agents and the team ship, and unblock decisions the same day. At the end of the month you get a one-page report: what moved, what it cost, what failed and what we change.
+Week one of every month we fix the plan: two or three workflows to move to agents, each with a number that says whether it worked. During the month I work in your channels and your repositories, review what the agents and the team ship, and unblock decisions quickly, usually within a working day. At the end of the month you get a one-page report: what moved, what it cost, what failed and what we change.
 
 ## Why this works
 
-I do this every day on my own lab. Our fleet is governed by a written rulebook, every failure is logged, and the hard lessons are published with DOIs, for example *Keeping Agents on a Leash* and *Silent by Construction*. You get rules that have already been broken once and fixed, not a slide deck.
+I do this every day on my own lab. Our fleet is governed by a written rulebook, failures are logged, and the hard lessons are published with DOIs, for example *Keeping Agents on a Leash* and *Silent by Construction*. You get rules that have already been broken once and fixed, not a slide deck.
 
 ## What it costs
 

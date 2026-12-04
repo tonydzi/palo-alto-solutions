@@ -1,6 +1,6 @@
 # For established companies: an AI plan that survives contact with your business
 
-> You have revenue, processes and people. You also have a pile of AI pilots that never reached production. I turn that into a plan, then into agents that run every day.
+> You have revenue, processes and people. You also have a pile of AI pilots that never reached production. I turn that into a plan, then into agents doing real work in production.
 
 Web version: https://palo-alto.ai/ai-native/for-business/
 
@@ -23,7 +23,7 @@ Our lab governs its own fleet this way and has published the model: an eight-dom
 
 | Step | Price | Terms |
 |---|---|---|
-| AI-native audit | $5,000 | five business days, credited against the next step |
+| AI-native audit | $5,000 | five business days, credited against a deployment sprint or fractional CTO started within 30 days |
 | Fractional AI CTO | $12,500 / month | one day a week, minimum three months |
 | AI training for teams | $4,000 | two half-day workshops on your own workflows, up to 15 people |
 

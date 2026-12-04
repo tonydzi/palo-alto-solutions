@@ -1,6 +1,6 @@
 # AI agents in production, not in a demo
 
-> A fixed-scope sprint: we pick one to three workflows, put agents on them in your systems, prove they work with tests and numbers, and train your team to run them.
+> A fixed-scope sprint: we pick one to three workflows, put agents on them in your systems, measure them with tests and numbers, and train your team to run them.
 
 Web version: https://palo-alto.ai/ai-native/ai-agent-deployment/
 
@@ -14,7 +14,7 @@ Web version: https://palo-alto.ai/ai-native/ai-agent-deployment/
 
 ## What makes it production
 
-Every agent we ship has four things: memory of your company, permissions enforced in code rather than in the prompt, a written rule file it loads every time, and tests for the failure modes we agreed on up front. Without those four, an agent is a demo that quietly stops working in a month. No system is perfect, so every workflow also gets monitoring and a human escalation path. We have the scars to prove it: our [casebook of control-plane failures](https://github.com/tonydzi/agent-control-plane-casebook) is public.
+Every agent we ship has four things: memory of your company, permissions enforced in code rather than in the prompt, a written rule file it loads every time, and tests for the failure modes we agreed on up front. In our experience, an agent missing any of the four tends to become a demo that quietly stops working. No system is perfect, so every workflow also gets monitoring and a human escalation path. We have the scars to prove it: our [casebook of control-plane failures](https://github.com/tonydzi/agent-control-plane-casebook) is public.
 
 ## Steps
 
