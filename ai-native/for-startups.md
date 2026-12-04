@@ -1,6 +1,6 @@
 # For startups: ship like a bigger team
 
-> You have a small team and a runway. I set up an AI-native way of building so the team you have gets more of the roadmap done.
+> You have a small team and a runway. I set up an AI-native way of building so the team you have can aim to get more of the roadmap done, measured from the first month.
 
 Web version: https://palo-alto.ai/ai-native/for-startups/
 

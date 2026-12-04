@@ -13,7 +13,7 @@ Web version: https://palo-alto.ai/ai-native/ai-native-audit/
 
 ## What you get
 
-- A ranked list of workflows to move to agents, each with the expected hours saved, the cost to build and the payback month.
+- A ranked list of workflows to move to agents, each with the expected hours saved, the cost to build and the estimated payback, or a note that it is not worth automating yet.
 - A target architecture: models, memory, access rules, evaluation, sized to your company.
 - A 90-day plan your own team can run, or that we run together.
 - A one-hour readout with you and your leads, recorded with your consent.
